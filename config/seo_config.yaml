@@ -1,0 +1,68 @@
+# SEO Performance Analyzer Configuration
+# B2B SaaS Optimization Framework
+
+site:
+  base_url: "https://your-saas.com"
+  crawl_delay: 1.0
+  max_pages: 500
+
+# Technical SEO Thresholds
+thresholds:
+  page_speed:
+    good: 1.5        # seconds
+    acceptable: 2.5  # seconds
+    poor: 4.0        # seconds
+  
+  title_tag:
+    min_chars: 30
+    max_chars: 60
+  
+  meta_description:
+    min_chars: 120
+    max_chars: 160
+  
+  content:
+    min_word_count: 800
+    ideal_keyword_density: 1.5  # percent
+
+# B2B SaaS Priority Pages
+priority_pages:
+  - /
+  - /pricing
+  - /features
+  - /integrations
+  - /customers
+  - /blog
+
+# Keyword Tracking Clusters (B2B SaaS focus)
+keyword_clusters:
+  core:
+    - "b2b saas marketing analytics"
+    - "marketing attribution software"
+    - "saas growth metrics"
+  long_tail:
+    - "how to track saas marketing roi"
+    - "best marketing analytics tools b2b"
+    - "clv prediction software saas"
+
+# Competitor Benchmarking Targets
+competitors:
+  - url: "https://competitor1.com"
+    name: "Competitor 1"
+  - url: "https://competitor2.com"
+    name: "Competitor 2"
+
+# Scoring Weights (100-point system)
+scoring:
+  technical_seo: 40
+  content_quality: 30
+  performance: 20
+  user_experience: 10
+
+# Alerts & Reporting
+reporting:
+  slack_webhook: ""
+  email_recipients:
+    - "marketing@yourcompany.com"
+  report_frequency: "weekly"
+  alert_on_score_drop: 10  # points
